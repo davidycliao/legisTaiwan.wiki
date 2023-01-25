@@ -14,3 +14,29 @@ Welcome to the legisTaiwan wiki!
 | [`get_executive_response()`](https://davidycliao.github.io/legisTaiwan/reference/get_executive_response.html)                |  8th  (2014/104) | [**Questions Answered by the Executives (行政院答復質詢事項)**](https://data.ly.gov.tw/getds.action?id=1) |
 
 &nbsp; 
+
+
+## Spoken Meeting Records (委員發言)
+
+
+
+
+## Bill Sponsors and Co-sponsors (法律提案)
+
+
+
+## Legislator Demographics (歷屆委員資料)
+
+
+
+
+## Questions Asked by Legislators (立委質詢)
+
+
+
+
+
+## Questions Answered by the Executives (行政院答復質詢事項)
+
+
+
